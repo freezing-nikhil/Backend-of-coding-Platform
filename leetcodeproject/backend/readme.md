@@ -42,7 +42,7 @@ A backend clone of a coding platform built for **hands-on learning**. The main g
 1. Clone the repo:
 
 ```bash
-git clone <repo-url>
+git clone <https://github.com/freezing-nikhil/Backend-of-coding-Platform.git>
 cd backend
 npm install
 
@@ -58,3 +58,4 @@ GEMINI_API_KEY=<key>
 NODE_ENV=development
 
 npm start
+
